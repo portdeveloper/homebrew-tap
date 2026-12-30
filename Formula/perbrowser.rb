@@ -1,11 +1,9 @@
 class Perbrowser < Formula
-  desc "One VPN per browser: per-instance WireGuard exits on macOS"
+  desc "One VPN per browser: isolated WireGuard exit per browser on macOS and Linux"
   homepage "https://github.com/portdeveloper/perbrowser"
-  url "https://github.com/portdeveloper/perbrowser/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "4de5181be6b70e75b22bf70b557fdbbda626e33e76c9bba05d25f0e3b866781d"
+  url "https://github.com/portdeveloper/perbrowser/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "ba930f6669b2517597dce2026e1cdf1b67a81de1084f675a661a16e26bdaef8f"
   license "MIT"
-
-  depends_on :macos
 
   def install
     bin.install "perbrowser"
